@@ -1,6 +1,6 @@
 <h1 align="center">Suraj Kumar</h1>
 
-<p align="center">I nudge divs 1px to the left at 3am and call it a design system.</p>
+<p align="center">The AI writes the code. I move it 1px to the left and take the credit.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/surajthesun">LinkedIn</a>
