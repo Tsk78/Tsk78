@@ -1,6 +1,6 @@
 <h1 align="center">Suraj Kumar</h1>
 
-<p align="center">I build web apps with React and TypeScript, and care how they look.</p>
+<p align="center">I nudge divs 1px to the left at 3am and call it a design system.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/surajthesun">LinkedIn</a>
