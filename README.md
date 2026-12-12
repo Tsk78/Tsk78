@@ -3,7 +3,8 @@
 <p align="center">Senior prompt engineer. Junior everything else.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/surajthesun">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/surajthesun">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://tsk78.github.io">Website</a>
 </p>
 
 <br />
