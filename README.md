@@ -1,23 +1,25 @@
 <h1 align="center">Suraj Kumar</h1>
 
-<p align="center">
-  <!-- TODO: one line on what you build and who for. Example: "I build full-stack web apps with React, Node and Postgres." -->
-  <b>ONE LINE ABOUT WHAT YOU BUILD</b>
-</p>
+<!-- TODO: add one line on what you build, e.g.
+<p align="center"><b>I build full-stack web apps with React, Node and Postgres.</b></p>
+-->
 
 <p align="center">
-  <!-- TODO: replace both links, or delete the one you don't want public -->
+  <!-- TODO: add your links, e.g.
   <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:YOUR-EMAIL">Email</a> &nbsp;·&nbsp;
-  <a href="https://tsk78.github.io">Website</a>
+  -->
+  <a href="https://github.com/Tsk78">github.com/Tsk78</a>
 </p>
 
 <br />
 
+<!-- TODO: uncomment and fill in
 ### Now
 
-- Working on: <!-- TODO: your current project, with a link -->
-- Learning: <!-- TODO: one thing -->
+- Working on: your current project, with a link
+- Learning: one thing
+-->
 
 ### Stack
 
