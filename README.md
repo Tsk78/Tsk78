@@ -1,6 +1,6 @@
 <h1 align="center">Suraj Kumar</h1>
 
-<p align="center">The AI writes the code. I move it 1px to the left and take the credit.</p>
+<p align="center">Senior prompt engineer. Junior everything else.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/surajthesun">LinkedIn</a>
