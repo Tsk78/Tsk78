@@ -4,13 +4,12 @@
 <p align="center"><b>I build full-stack web apps with React, Node and Postgres.</b></p>
 -->
 
+<!-- TODO: add your links, e.g.
 <p align="center">
-  <!-- TODO: add your links, e.g.
   <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:YOUR-EMAIL">Email</a> &nbsp;·&nbsp;
-  -->
-  <a href="https://github.com/Tsk78">github.com/Tsk78</a>
 </p>
+  -->
 
 <br />
 
