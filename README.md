@@ -1,24 +1,16 @@
 <h1 align="center">Suraj Kumar</h1>
 
-<!-- TODO: add one line on what you build, e.g.
-<p align="center"><b>I build full-stack web apps with React, Node and Postgres.</b></p>
--->
+<p align="center">I build web apps with React and TypeScript, and care how they look.</p>
 
-<!-- TODO: add your links, e.g.
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:YOUR-EMAIL">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/surajthesun">LinkedIn</a>
 </p>
-  -->
 
 <br />
 
-<!-- TODO: uncomment and fill in
 ### Now
 
-- Working on: your current project, with a link
-- Learning: one thing
--->
+Student developer at SUTD, studying Computer Science and Design.
 
 ### Stack
 
