@@ -29,4 +29,14 @@
 
 <br />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/routemap-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/routemap-header-light.svg" />
+  <img src="assets/routemap-header-dark.svg" width="100%" alt="Route map" />
+</picture>
+
+<a href="https://github.com/Tsk78?tab=repositories"><img src="assets/routemap.svg" width="100%" alt="Route map. Web line, 2023 to 2024: website, AWS project, TJC WayFinder, UniBridge. Express section, no stops. Build line, 2026: WildDex, ML notebooks, fall detection, Keyglance, TELEBOT, MyLifeOS, Lyt. You are here." /></a>
+
+<br />
+
 <sub>This README was written by a human. Allegedly.</sub>
