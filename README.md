@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-dark.svg" width="100%" alt="Suraj Kumar. Senior prompt engineer. Junior everything else. Student at SUTD, Computer Science and Design. user: what do you do? suraj: Build for the web. Break it. Rebuild it slightly less broken. user: and the AI? suraj: It writes the first draft. I write the next four. user: how do I reach you? suraj: LinkedIn. Or open an issue. I reply when the model's down." />
-</picture>
+<img src="assets/board.svg" width="100%" alt="Departure board for Suraj Kumar, SUTD terminal. 03:00 Production via vibes: delayed. 08:30 SUTD CS+Design via lecture: boarding. 11:00 React via TypeScript: on time. 23:59 Deadline via panic: final call. Sleep: cancelled. Ticker: Senior prompt engineer. Junior everything else." />
 
 <p>
   <a href="https://www.linkedin.com/in/surajthesun"><b>LinkedIn</b></a> &nbsp;·&nbsp;

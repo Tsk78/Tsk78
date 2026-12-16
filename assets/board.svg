@@ -1,0 +1,1898 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="384" viewBox="0 0 840 384" role="img"
+ aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 React via TypeScript, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Senior prompt engineer. Junior everything else.">
+<style>
+  text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; text-anchor: middle; }
+  .fr { opacity: 0; animation: blip 0.07s steps(1); }
+  .fin { opacity: 0; animation: land .01s linear forwards; }
+  .blink { animation: land .01s linear forwards, blink 1.2s steps(1) infinite; }
+  .label { font-size: 10px; letter-spacing: .14em; fill: #6b6e75; text-anchor: start; font-weight: 600; }
+  .tick { animation: tick 38s linear infinite; }
+  @keyframes blip { 0%, 100% { opacity: 1; } }
+  @keyframes land { to { opacity: 1; } }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: .15; } }
+  @keyframes tick { to { transform: translateX(-1600px); } }
+  @media (prefers-reduced-motion: reduce) {
+    .fr { display: none; } .fin, .blink { animation: none; opacity: 1; } .tick { animation: none; }
+  }
+</style>
+<rect width="840" height="384" rx="12" fill="#0e0e10"/>
+<rect x="1" y="1" width="838" height="382" rx="11" fill="none" stroke="#26272b"/>
+<text x="28" y="58" style="text-anchor:start;font-size:30px;letter-spacing:-.01em" fill="#f2f1ec">SURAJ KUMAR</text>
+<text x="28" y="80" class="label" style="fill:#ffc21a">DEPARTURES  ·  SUTD TERMINAL</text>
+<rect x="725.0" y="38" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.20s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.27s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.34s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.41s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.48s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.55s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.62s" x="732.8" y="55.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:0.69s" x="732.8" y="55.8" fill="#ffc21a" font-size="16">0</text>
+<rect x="725.0" y="49.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="742.4" y="38" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.25s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.32s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.39s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.46s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.53s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.60s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.67s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.74s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.81s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.88s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.95s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.02s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.09s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.16s" x="750.2" y="55.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fin" style="animation-delay:1.23s" x="750.2" y="55.8" fill="#ffc21a" font-size="16">3</text>
+<rect x="742.4" y="49.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="759.8" y="38" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.30s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.37s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.44s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.51s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.58s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.65s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.72s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.79s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.86s" x="767.6" y="55.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fin" style="animation-delay:0.93s" x="767.6" y="55.8" fill="#ffc21a" font-size="16">:</text>
+<rect x="759.8" y="49.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="777.2" y="38" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.35s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.42s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.49s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.56s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.63s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.70s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.77s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.84s" x="785.0" y="55.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fin" style="animation-delay:0.91s" x="785.0" y="55.8" fill="#ffc21a" font-size="16">0</text>
+<rect x="777.2" y="49.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="794.6" y="38" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.47s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.54s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.61s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.68s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.75s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.82s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.89s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.96s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.03s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.10s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.17s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.24s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.31s" x="802.4" y="55.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:1.38s" x="802.4" y="55.8" fill="#ffc21a" font-size="16">0</text>
+<rect x="794.6" y="49.5" width="15.6" height="1" fill="#0a0a0b"/>
+<text x="812" y="80" class="label" style="text-anchor:end">LOCAL TIME, ALWAYS</text>
+<text x="28" y="118" class="label">TIME</text>
+<text x="127.0" y="118" class="label">DESTINATION</text>
+<text x="417.4" y="118" class="label">VIA</text>
+<text x="620.8" y="118" class="label">STATUS</text>
+<line x1="28" y1="126" x2="812" y2="126" stroke="#26272b"/>
+<rect x="28.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="35.8" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.47s" x="35.8" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.54s" x="35.8" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.61s" x="35.8" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.68s" x="35.8" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:0.75s" x="35.8" y="155.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="28.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="45.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="53.2" y="155.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.47s" x="53.2" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.54s" x="53.2" y="155.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.61s" x="53.2" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.68s" x="53.2" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.75s" x="53.2" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fin" style="animation-delay:0.82s" x="53.2" y="155.8" fill="#f2f1ec" font-size="16">3</text>
+<rect x="45.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="62.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="70.6" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.47s" x="70.6" y="155.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.54s" x="70.6" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.61s" x="70.6" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.68s" x="70.6" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fin" style="animation-delay:0.75s" x="70.6" y="155.8" fill="#f2f1ec" font-size="16">:</text>
+<rect x="62.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="80.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.47s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.54s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.61s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.68s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.75s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.82s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.89s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.96s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.03s" x="88.0" y="155.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fin" style="animation-delay:1.10s" x="88.0" y="155.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="80.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="97.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="105.4" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.47s" x="105.4" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.54s" x="105.4" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.61s" x="105.4" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.68s" x="105.4" y="155.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:0.75s" x="105.4" y="155.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="97.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="127.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="134.8" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.47s" x="134.8" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.54s" x="134.8" y="155.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.61s" x="134.8" y="155.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.68s" x="134.8" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.75s" x="134.8" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fin" style="animation-delay:0.82s" x="134.8" y="155.8" fill="#f2f1ec" font-size="16">P</text>
+<rect x="127.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="144.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="152.2" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.47s" x="152.2" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.54s" x="152.2" y="155.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.61s" x="152.2" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.68s" x="152.2" y="155.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fin" style="animation-delay:0.75s" x="152.2" y="155.8" fill="#f2f1ec" font-size="16">R</text>
+<rect x="144.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="161.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.47s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.54s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.61s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.68s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.75s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.82s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.89s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.96s" x="169.6" y="155.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fin" style="animation-delay:1.03s" x="169.6" y="155.8" fill="#f2f1ec" font-size="16">O</text>
+<rect x="161.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="179.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.47s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.54s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.61s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.68s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.75s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.82s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.89s" x="187.0" y="155.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fin" style="animation-delay:0.96s" x="187.0" y="155.8" fill="#f2f1ec" font-size="16">D</text>
+<rect x="179.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="196.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.47s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.54s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.61s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.68s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.75s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.82s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.89s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.96s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.03s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.10s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.17s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.24s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.31s" x="204.4" y="155.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:1.38s" x="204.4" y="155.8" fill="#f2f1ec" font-size="16">U</text>
+<rect x="196.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="214.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.47s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.54s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.61s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.68s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.75s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.82s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.89s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.96s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.03s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.10s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.17s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.24s" x="221.8" y="155.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fin" style="animation-delay:1.31s" x="221.8" y="155.8" fill="#f2f1ec" font-size="16">C</text>
+<rect x="214.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="231.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="239.2" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.47s" x="239.2" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.54s" x="239.2" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.61s" x="239.2" y="155.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fin" style="animation-delay:0.68s" x="239.2" y="155.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="231.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="248.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.47s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.54s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.61s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.68s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.75s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.82s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.89s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.96s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.03s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.10s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.17s" x="256.6" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fin" style="animation-delay:1.24s" x="256.6" y="155.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="248.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="266.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="274.0" y="155.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.47s" x="274.0" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.54s" x="274.0" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.61s" x="274.0" y="155.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.68s" x="274.0" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.75s" x="274.0" y="155.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:0.82s" x="274.0" y="155.8" fill="#f2f1ec" font-size="16">O</text>
+<rect x="266.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="283.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.47s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.54s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.61s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.68s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.75s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.82s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.89s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.96s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.03s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.10s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.17s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.24s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.31s" x="291.4" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fin" style="animation-delay:1.38s" x="291.4" y="155.8" fill="#f2f1ec" font-size="16">N</text>
+<rect x="283.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="301.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="301.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="318.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="318.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="335.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="335.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="353.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="353.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="370.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="370.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="388.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="388.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="417.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.47s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.54s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.61s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.68s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.75s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.82s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.89s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.96s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.03s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.10s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.17s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.24s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.31s" x="425.2" y="155.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fin" style="animation-delay:1.38s" x="425.2" y="155.8" fill="#f2f1ec" font-size="16">V</text>
+<rect x="417.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="434.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.47s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.54s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.61s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.68s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.75s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.82s" x="442.6" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fin" style="animation-delay:0.89s" x="442.6" y="155.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="434.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="452.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.47s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.54s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.61s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.68s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.75s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.82s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.89s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.96s" x="460.0" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.03s" x="460.0" y="155.8" fill="#f2f1ec" font-size="16">B</text>
+<rect x="452.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="469.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.47s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.54s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.61s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.68s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.75s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.82s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.89s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.96s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.03s" x="477.4" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.10s" x="477.4" y="155.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="469.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="487.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.47s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.54s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.61s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.68s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.75s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.82s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.89s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.96s" x="494.8" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fin" style="animation-delay:1.03s" x="494.8" y="155.8" fill="#f2f1ec" font-size="16">S</text>
+<rect x="487.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="504.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="504.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="521.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="521.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="539.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="539.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="556.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="556.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="574.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="574.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="591.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="591.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="620.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.47s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.54s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.61s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.68s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.75s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.82s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.89s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.96s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.03s" x="628.6" y="155.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fin" style="animation-delay:1.10s" x="628.6" y="155.8" fill="#ffc21a" font-size="16">D</text>
+<rect x="620.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="638.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.47s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.54s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.61s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.68s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.75s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.82s" x="646.0" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fin" style="animation-delay:0.89s" x="646.0" y="155.8" fill="#ffc21a" font-size="16">E</text>
+<rect x="638.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="655.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.47s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.54s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.61s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.68s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.75s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.82s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.89s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.96s" x="663.4" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:1.03s" x="663.4" y="155.8" fill="#ffc21a" font-size="16">L</text>
+<rect x="655.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="673.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.47s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.54s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.61s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.68s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.75s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.82s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.89s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.96s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.03s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.10s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.17s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.24s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.31s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.38s" x="680.8" y="155.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fin" style="animation-delay:1.45s" x="680.8" y="155.8" fill="#ffc21a" font-size="16">A</text>
+<rect x="673.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="690.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.47s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.54s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.61s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.68s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.75s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.82s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.89s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.96s" x="698.2" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fin" style="animation-delay:1.03s" x="698.2" y="155.8" fill="#ffc21a" font-size="16">Y</text>
+<rect x="690.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="707.8" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.47s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.54s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.61s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.68s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.75s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.82s" x="715.6" y="155.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fin" style="animation-delay:0.89s" x="715.6" y="155.8" fill="#ffc21a" font-size="16">E</text>
+<rect x="707.8" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="725.2" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.40s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.47s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.54s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.61s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.68s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.75s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.82s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.89s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.96s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.03s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.10s" x="733.0" y="155.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:1.17s" x="733.0" y="155.8" fill="#ffc21a" font-size="16">D</text>
+<rect x="725.2" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="742.6" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="742.6" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="760.0" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="760.0" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="777.4" y="138" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="777.4" y="149.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="28.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="35.8" y="189.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.59s" x="35.8" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.66s" x="35.8" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.73s" x="35.8" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.80s" x="35.8" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.87s" x="35.8" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fin" style="animation-delay:0.94s" x="35.8" y="189.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="28.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="45.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.59s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.66s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.73s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.80s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.87s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.94s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.01s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.08s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.15s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.22s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.29s" x="53.2" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fin" style="animation-delay:1.36s" x="53.2" y="189.8" fill="#f2f1ec" font-size="16">8</text>
+<rect x="45.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="62.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.59s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.66s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.73s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.80s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.87s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.94s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.01s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.08s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.15s" x="70.6" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:1.22s" x="70.6" y="189.8" fill="#f2f1ec" font-size="16">:</text>
+<rect x="62.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="80.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.59s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.66s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.73s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.80s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.87s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.94s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.01s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.08s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.15s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.22s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.29s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.36s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.43s" x="88.0" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fin" style="animation-delay:1.50s" x="88.0" y="189.8" fill="#f2f1ec" font-size="16">3</text>
+<rect x="80.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="97.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.59s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.66s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.73s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.80s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.87s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.94s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.01s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.08s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.15s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.22s" x="105.4" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fin" style="animation-delay:1.29s" x="105.4" y="189.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="97.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="127.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="134.8" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.59s" x="134.8" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.66s" x="134.8" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.73s" x="134.8" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.80s" x="134.8" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:0.87s" x="134.8" y="189.8" fill="#f2f1ec" font-size="16">S</text>
+<rect x="127.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="144.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.59s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.66s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.73s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.80s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.87s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.94s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.01s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.08s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.15s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.22s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.29s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.36s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.43s" x="152.2" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fin" style="animation-delay:1.50s" x="152.2" y="189.8" fill="#f2f1ec" font-size="16">U</text>
+<rect x="144.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="161.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.59s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.66s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.73s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.80s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.87s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.94s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.01s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.08s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.15s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.22s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.29s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.36s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.43s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.50s" x="169.6" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:1.57s" x="169.6" y="189.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="161.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="179.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="187.0" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.59s" x="187.0" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.66s" x="187.0" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.73s" x="187.0" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.80s" x="187.0" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fin" style="animation-delay:0.87s" x="187.0" y="189.8" fill="#f2f1ec" font-size="16">D</text>
+<rect x="179.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="196.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="196.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="214.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="221.8" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.59s" x="221.8" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.66s" x="221.8" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.73s" x="221.8" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.80s" x="221.8" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fin" style="animation-delay:0.87s" x="221.8" y="189.8" fill="#f2f1ec" font-size="16">C</text>
+<rect x="214.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="231.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="239.2" y="189.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.59s" x="239.2" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.66s" x="239.2" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.73s" x="239.2" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.80s" x="239.2" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fin" style="animation-delay:0.87s" x="239.2" y="189.8" fill="#f2f1ec" font-size="16">S</text>
+<rect x="231.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="248.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.59s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.66s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.73s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.80s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.87s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.94s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.01s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.08s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.15s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.22s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.29s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.36s" x="256.6" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fin" style="animation-delay:1.43s" x="256.6" y="189.8" fill="#f2f1ec" font-size="16">+</text>
+<rect x="248.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="266.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.59s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.66s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.73s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.80s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.87s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.94s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.01s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.08s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.15s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.22s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.29s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.36s" x="274.0" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fin" style="animation-delay:1.43s" x="274.0" y="189.8" fill="#f2f1ec" font-size="16">D</text>
+<rect x="266.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="283.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.59s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.66s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.73s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.80s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.87s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.94s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.01s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.08s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.15s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.22s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.29s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.36s" x="291.4" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:1.43s" x="291.4" y="189.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="283.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="301.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.59s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.66s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.73s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.80s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.87s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.94s" x="308.8" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fin" style="animation-delay:1.01s" x="308.8" y="189.8" fill="#f2f1ec" font-size="16">S</text>
+<rect x="301.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="318.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="326.2" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.59s" x="326.2" y="189.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.66s" x="326.2" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.73s" x="326.2" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.80s" x="326.2" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fin" style="animation-delay:0.87s" x="326.2" y="189.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="318.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="335.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="343.6" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.59s" x="343.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.66s" x="343.6" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.73s" x="343.6" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:0.80s" x="343.6" y="189.8" fill="#f2f1ec" font-size="16">G</text>
+<rect x="335.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="353.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="361.0" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.59s" x="361.0" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.66s" x="361.0" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.73s" x="361.0" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:0.80s" x="361.0" y="189.8" fill="#f2f1ec" font-size="16">N</text>
+<rect x="353.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="370.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="370.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="388.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="388.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="417.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.59s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.66s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.73s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.80s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.87s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.94s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.01s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.08s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.15s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.22s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.29s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.36s" x="425.2" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fin" style="animation-delay:1.43s" x="425.2" y="189.8" fill="#f2f1ec" font-size="16">L</text>
+<rect x="417.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="434.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.59s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.66s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.73s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.80s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.87s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.94s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.01s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.08s" x="442.6" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fin" style="animation-delay:1.15s" x="442.6" y="189.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="434.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="452.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="460.0" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.59s" x="460.0" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.66s" x="460.0" y="189.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.73s" x="460.0" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fin" style="animation-delay:0.80s" x="460.0" y="189.8" fill="#f2f1ec" font-size="16">C</text>
+<rect x="452.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="469.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.59s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.66s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.73s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.80s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.87s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.94s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.01s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.08s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.15s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.22s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.29s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.36s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.43s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.50s" x="477.4" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.57s" x="477.4" y="189.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="469.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="487.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.59s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.66s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.73s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.80s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.87s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.94s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.01s" x="494.8" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fin" style="animation-delay:1.08s" x="494.8" y="189.8" fill="#f2f1ec" font-size="16">U</text>
+<rect x="487.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="504.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.59s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.66s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.73s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.80s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.87s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.94s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.01s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.08s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.15s" x="512.2" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fin" style="animation-delay:1.22s" x="512.2" y="189.8" fill="#f2f1ec" font-size="16">R</text>
+<rect x="504.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="521.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.59s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.66s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.73s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.80s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.87s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.94s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.01s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.08s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.15s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.22s" x="529.6" y="189.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fin" style="animation-delay:1.29s" x="529.6" y="189.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="521.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="539.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="539.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="556.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="556.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="574.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="574.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="591.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="591.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="620.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.59s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.66s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.73s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.80s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.87s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.94s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.01s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.08s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.15s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.22s" x="628.6" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fin" style="animation-delay:1.29s" x="628.6" y="189.8" fill="#3ddc84" font-size="16">B</text>
+<rect x="620.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="638.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.59s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.66s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.73s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.80s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.87s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.94s" x="646.0" y="189.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fin" style="animation-delay:1.01s" x="646.0" y="189.8" fill="#3ddc84" font-size="16">O</text>
+<rect x="638.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="655.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.59s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.66s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.73s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.80s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.87s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.94s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.01s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.08s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.15s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.22s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.29s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.36s" x="663.4" y="189.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fin" style="animation-delay:1.43s" x="663.4" y="189.8" fill="#3ddc84" font-size="16">A</text>
+<rect x="655.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="673.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.59s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.66s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.73s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.80s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.87s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.94s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.01s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.08s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.15s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.22s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.29s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.36s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.43s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.50s" x="680.8" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fin" style="animation-delay:1.57s" x="680.8" y="189.8" fill="#3ddc84" font-size="16">R</text>
+<rect x="673.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="690.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="698.2" y="189.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.59s" x="698.2" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.66s" x="698.2" y="189.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.73s" x="698.2" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.80s" x="698.2" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.87s" x="698.2" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fin" style="animation-delay:0.94s" x="698.2" y="189.8" fill="#3ddc84" font-size="16">D</text>
+<rect x="690.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="707.8" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.59s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.66s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.73s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.80s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.87s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.94s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.01s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.08s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.15s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.22s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.29s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.36s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.43s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.50s" x="715.6" y="189.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fin" style="animation-delay:1.57s" x="715.6" y="189.8" fill="#3ddc84" font-size="16">I</text>
+<rect x="707.8" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="725.2" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.59s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.66s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.73s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.80s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.87s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.94s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.01s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.08s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.15s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.22s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.29s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.36s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.43s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.50s" x="733.0" y="189.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.57s" x="733.0" y="189.8" fill="#3ddc84" font-size="16">N</text>
+<rect x="725.2" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="742.6" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.52s" x="750.4" y="189.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.59s" x="750.4" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.66s" x="750.4" y="189.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.73s" x="750.4" y="189.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.80s" x="750.4" y="189.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:0.87s" x="750.4" y="189.8" fill="#3ddc84" font-size="16">G</text>
+<rect x="742.6" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="760.0" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="760.0" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="777.4" y="172" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="777.4" y="183.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="28.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.71s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.78s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.85s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.92s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.99s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.06s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.13s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.20s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.27s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.34s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.41s" x="35.8" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fin" style="animation-delay:1.48s" x="35.8" y="223.8" fill="#f2f1ec" font-size="16">1</text>
+<rect x="28.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="45.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="53.2" y="223.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.71s" x="53.2" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.78s" x="53.2" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.85s" x="53.2" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.92s" x="53.2" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:0.99s" x="53.2" y="223.8" fill="#f2f1ec" font-size="16">1</text>
+<rect x="45.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="62.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.71s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.78s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.85s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.92s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.99s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.06s" x="70.6" y="223.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fin" style="animation-delay:1.13s" x="70.6" y="223.8" fill="#f2f1ec" font-size="16">:</text>
+<rect x="62.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="80.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.71s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.78s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.85s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.92s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.99s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.06s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.13s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.20s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.27s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.34s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.41s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.48s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.55s" x="88.0" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:1.62s" x="88.0" y="223.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="80.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="97.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="105.4" y="223.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.71s" x="105.4" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.78s" x="105.4" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.85s" x="105.4" y="223.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.92s" x="105.4" y="223.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:0.99s" x="105.4" y="223.8" fill="#f2f1ec" font-size="16">0</text>
+<rect x="97.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="127.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="134.8" y="223.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.71s" x="134.8" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.78s" x="134.8" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.85s" x="134.8" y="223.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fin" style="animation-delay:0.92s" x="134.8" y="223.8" fill="#f2f1ec" font-size="16">R</text>
+<rect x="127.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="144.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.71s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.78s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.85s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.92s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.99s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.06s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.13s" x="152.2" y="223.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fin" style="animation-delay:1.20s" x="152.2" y="223.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="144.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="161.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.71s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.78s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.85s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.92s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.99s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.06s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.13s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.20s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.27s" x="169.6" y="223.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fin" style="animation-delay:1.34s" x="169.6" y="223.8" fill="#f2f1ec" font-size="16">A</text>
+<rect x="161.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="179.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.71s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.78s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.85s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.92s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.99s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.06s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.13s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.20s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.27s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.34s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.41s" x="187.0" y="223.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:1.48s" x="187.0" y="223.8" fill="#f2f1ec" font-size="16">C</text>
+<rect x="179.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="196.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="204.4" y="223.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.71s" x="204.4" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.78s" x="204.4" y="223.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.85s" x="204.4" y="223.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.92s" x="204.4" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:0.99s" x="204.4" y="223.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="196.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="214.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="214.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="231.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="231.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="248.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="248.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="266.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="266.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="283.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="283.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="301.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="301.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="318.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="318.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="335.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="335.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="353.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="353.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="370.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="370.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="388.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="388.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="417.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.71s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.78s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.85s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.92s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.99s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.06s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.13s" x="425.2" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fin" style="animation-delay:1.20s" x="425.2" y="223.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="417.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="434.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="442.6" y="223.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.71s" x="442.6" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.78s" x="442.6" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.85s" x="442.6" y="223.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fin" style="animation-delay:0.92s" x="442.6" y="223.8" fill="#f2f1ec" font-size="16">Y</text>
+<rect x="434.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="452.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.71s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.78s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.85s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.92s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.99s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.06s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.13s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.20s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.27s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.34s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.41s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.48s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.55s" x="460.0" y="223.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:1.62s" x="460.0" y="223.8" fill="#f2f1ec" font-size="16">P</text>
+<rect x="452.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="469.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.71s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.78s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.85s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.92s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.99s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.06s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.13s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.20s" x="477.4" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fin" style="animation-delay:1.27s" x="477.4" y="223.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="469.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="487.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.71s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.78s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.85s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.92s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.99s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.06s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.13s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.20s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.27s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.34s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.41s" x="494.8" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:1.48s" x="494.8" y="223.8" fill="#f2f1ec" font-size="16">S</text>
+<rect x="487.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="504.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="512.2" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.71s" x="512.2" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.78s" x="512.2" y="223.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.85s" x="512.2" y="223.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.92s" x="512.2" y="223.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.99s" x="512.2" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:1.06s" x="512.2" y="223.8" fill="#f2f1ec" font-size="16">C</text>
+<rect x="504.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="521.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.71s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.78s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.85s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.92s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.99s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.06s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.13s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.20s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.27s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.34s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.41s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.48s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.55s" x="529.6" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fin" style="animation-delay:1.62s" x="529.6" y="223.8" fill="#f2f1ec" font-size="16">R</text>
+<rect x="521.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="539.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.71s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.78s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.85s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.92s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.99s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.06s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.13s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.20s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.27s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.34s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.41s" x="547.0" y="223.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fin" style="animation-delay:1.48s" x="547.0" y="223.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="539.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="556.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.71s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.78s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.85s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.92s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.99s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.06s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.13s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.20s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.27s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.34s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.41s" x="564.4" y="223.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fin" style="animation-delay:1.48s" x="564.4" y="223.8" fill="#f2f1ec" font-size="16">P</text>
+<rect x="556.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="574.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="581.8" y="223.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.71s" x="581.8" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.78s" x="581.8" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.85s" x="581.8" y="223.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.92s" x="581.8" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.99s" x="581.8" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fin" style="animation-delay:1.06s" x="581.8" y="223.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="574.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="591.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="591.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="620.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.71s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.78s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.85s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.92s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.99s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.06s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.13s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.20s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.27s" x="628.6" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fin" style="animation-delay:1.34s" x="628.6" y="223.8" fill="#f2f1ec" font-size="16">O</text>
+<rect x="620.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="638.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.71s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.78s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.85s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:0.92s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.99s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.06s" x="646.0" y="223.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.13s" x="646.0" y="223.8" fill="#f2f1ec" font-size="16">N</text>
+<rect x="638.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="655.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="655.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="673.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.71s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.78s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.85s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.92s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.99s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.06s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.13s" x="680.8" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fin" style="animation-delay:1.20s" x="680.8" y="223.8" fill="#f2f1ec" font-size="16">T</text>
+<rect x="673.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="690.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.71s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.78s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.85s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.92s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.99s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.06s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.13s" x="698.2" y="223.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fin" style="animation-delay:1.20s" x="698.2" y="223.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="690.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="707.8" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="715.6" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.71s" x="715.6" y="223.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.78s" x="715.6" y="223.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.85s" x="715.6" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.92s" x="715.6" y="223.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.99s" x="715.6" y="223.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fin" style="animation-delay:1.06s" x="715.6" y="223.8" fill="#f2f1ec" font-size="16">M</text>
+<rect x="707.8" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="725.2" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.64s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.71s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.78s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.85s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.92s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.99s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.06s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.13s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.20s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.27s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.34s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.41s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.48s" x="733.0" y="223.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fin" style="animation-delay:1.55s" x="733.0" y="223.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="725.2" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="742.6" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="742.6" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="760.0" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="760.0" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="777.4" y="206" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="777.4" y="217.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="28.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.83s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.90s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.97s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.04s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.11s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.18s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.25s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.32s" x="35.8" y="257.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.39s" x="35.8" y="257.8" fill="#f2f1ec" font-size="16">2</text>
+<rect x="28.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="45.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.83s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.90s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.97s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.04s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.11s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.18s" x="53.2" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fin" style="animation-delay:1.25s" x="53.2" y="257.8" fill="#f2f1ec" font-size="16">3</text>
+<rect x="45.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="62.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.83s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.90s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.97s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.04s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.11s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.18s" x="70.6" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:1.25s" x="70.6" y="257.8" fill="#f2f1ec" font-size="16">:</text>
+<rect x="62.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="80.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.83s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.90s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.97s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.04s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.11s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.18s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.25s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.32s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.39s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.46s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.53s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.60s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.67s" x="88.0" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fin" style="animation-delay:1.74s" x="88.0" y="257.8" fill="#f2f1ec" font-size="16">5</text>
+<rect x="80.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="97.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.83s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.90s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.97s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.04s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.11s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.18s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.25s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.32s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.39s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.46s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.53s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.60s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.67s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.74s" x="105.4" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fin" style="animation-delay:1.81s" x="105.4" y="257.8" fill="#f2f1ec" font-size="16">9</text>
+<rect x="97.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="127.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.83s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.90s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.97s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.04s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.11s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.18s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.25s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.32s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.39s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.46s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.53s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.60s" x="134.8" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fin" style="animation-delay:1.67s" x="134.8" y="257.8" fill="#f2f1ec" font-size="16">D</text>
+<rect x="127.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="144.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.83s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.90s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.97s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.04s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.11s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.18s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.25s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.32s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.39s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.46s" x="152.2" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fin" style="animation-delay:1.53s" x="152.2" y="257.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="144.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="161.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="169.6" y="257.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:0.83s" x="169.6" y="257.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.90s" x="169.6" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:0.97s" x="169.6" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.04s" x="169.6" y="257.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fin" style="animation-delay:1.11s" x="169.6" y="257.8" fill="#f2f1ec" font-size="16">A</text>
+<rect x="161.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="179.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.83s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.90s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.97s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.04s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.11s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.18s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.25s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.32s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.39s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.46s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.53s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.60s" x="187.0" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fin" style="animation-delay:1.67s" x="187.0" y="257.8" fill="#f2f1ec" font-size="16">D</text>
+<rect x="179.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="196.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.83s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.90s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.97s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.04s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.11s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.18s" x="204.4" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fin" style="animation-delay:1.25s" x="204.4" y="257.8" fill="#f2f1ec" font-size="16">L</text>
+<rect x="196.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="214.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.83s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.90s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.97s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.04s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.11s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.18s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.25s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.32s" x="221.8" y="257.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fin" style="animation-delay:1.39s" x="221.8" y="257.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="214.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="231.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.83s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.90s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.97s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.04s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.11s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.18s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.25s" x="239.2" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:1.32s" x="239.2" y="257.8" fill="#f2f1ec" font-size="16">N</text>
+<rect x="231.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="248.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.83s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:0.90s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.97s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.04s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.11s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.18s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.25s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.32s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.39s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.46s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.53s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.60s" x="256.6" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fin" style="animation-delay:1.67s" x="256.6" y="257.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="248.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="266.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="266.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="283.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="283.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="301.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="301.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="318.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="318.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="335.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="335.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="353.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="353.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="370.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="370.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="388.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="388.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="417.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="425.2" y="257.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.83s" x="425.2" y="257.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.90s" x="425.2" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:0.97s" x="425.2" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fr" style="animation-delay:1.04s" x="425.2" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.11s" x="425.2" y="257.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fin" style="animation-delay:1.18s" x="425.2" y="257.8" fill="#f2f1ec" font-size="16">P</text>
+<rect x="417.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="434.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.83s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.90s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:0.97s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.04s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.11s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.18s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.25s" x="442.6" y="257.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fin" style="animation-delay:1.32s" x="442.6" y="257.8" fill="#f2f1ec" font-size="16">A</text>
+<rect x="434.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="452.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="460.0" y="257.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:0.83s" x="460.0" y="257.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:0.90s" x="460.0" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:0.97s" x="460.0" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fin" style="animation-delay:1.04s" x="460.0" y="257.8" fill="#f2f1ec" font-size="16">N</text>
+<rect x="452.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="469.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.83s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.90s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.97s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.04s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.11s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.18s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.25s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.32s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.39s" x="477.4" y="257.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fin" style="animation-delay:1.46s" x="477.4" y="257.8" fill="#f2f1ec" font-size="16">I</text>
+<rect x="469.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="487.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.83s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.90s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.97s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.04s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.11s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.18s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.25s" x="494.8" y="257.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:1.32s" x="494.8" y="257.8" fill="#f2f1ec" font-size="16">C</text>
+<rect x="487.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="504.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="504.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="521.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="521.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="539.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="539.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="556.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="556.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="574.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="574.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="591.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="591.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="620.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.83s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.90s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.97s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.04s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.11s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.18s" x="628.6" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fin blink" style="animation-delay:1.25s, 2.40s" x="628.6" y="257.8" fill="#ffc21a" font-size="16">F</text>
+<rect x="620.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="638.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.83s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.90s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:0.97s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.04s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.11s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.18s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.25s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.32s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.39s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.46s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.53s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.60s" x="646.0" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fin blink" style="animation-delay:1.67s, 2.40s" x="646.0" y="257.8" fill="#ffc21a" font-size="16">I</text>
+<rect x="638.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="655.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.83s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.90s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.97s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.04s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.11s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.18s" x="663.4" y="257.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fin blink" style="animation-delay:1.25s, 2.40s" x="663.4" y="257.8" fill="#ffc21a" font-size="16">N</text>
+<rect x="655.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="673.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.83s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.90s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.97s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.04s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.11s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.18s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.25s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.32s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.39s" x="680.8" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fin blink" style="animation-delay:1.46s, 2.40s" x="680.8" y="257.8" fill="#ffc21a" font-size="16">A</text>
+<rect x="673.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="690.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:0.83s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.90s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.97s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.04s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.11s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.18s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.25s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.32s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.39s" x="698.2" y="257.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fin blink" style="animation-delay:1.46s, 2.40s" x="698.2" y="257.8" fill="#ffc21a" font-size="16">L</text>
+<rect x="690.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="707.8" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="707.8" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="725.2" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:0.83s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.90s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:0.97s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.04s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.11s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.18s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.25s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.32s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.39s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.46s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.53s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.60s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.67s" x="733.0" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fin blink" style="animation-delay:1.74s, 2.40s" x="733.0" y="257.8" fill="#ffc21a" font-size="16">C</text>
+<rect x="725.2" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="742.6" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.83s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.90s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:0.97s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.04s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.11s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.18s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.25s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.32s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.39s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.46s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.53s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.60s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.67s" x="750.4" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fin blink" style="animation-delay:1.74s, 2.40s" x="750.4" y="257.8" fill="#ffc21a" font-size="16">A</text>
+<rect x="742.6" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="760.0" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="767.8" y="257.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:0.83s" x="767.8" y="257.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.90s" x="767.8" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.97s" x="767.8" y="257.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.04s" x="767.8" y="257.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.11s" x="767.8" y="257.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fin blink" style="animation-delay:1.18s, 2.40s" x="767.8" y="257.8" fill="#ffc21a" font-size="16">L</text>
+<rect x="760.0" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="777.4" y="240" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.76s" x="785.2" y="257.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:0.83s" x="785.2" y="257.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:0.90s" x="785.2" y="257.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:0.97s" x="785.2" y="257.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.04s" x="785.2" y="257.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.11s" x="785.2" y="257.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fin blink" style="animation-delay:1.18s, 2.40s" x="785.2" y="257.8" fill="#ffc21a" font-size="16">L</text>
+<rect x="777.4" y="251.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="28.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="35.8" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:0.95s" x="35.8" y="291.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.02s" x="35.8" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.09s" x="35.8" y="291.8" fill="#8d8f94" font-size="16">M</text>
+<text class="fr" style="animation-delay:1.16s" x="35.8" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fin" style="animation-delay:1.23s" x="35.8" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="28.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="45.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:0.95s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.02s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.09s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.16s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.23s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.30s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.37s" x="53.2" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fin" style="animation-delay:1.44s" x="53.2" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="45.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="62.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:0.95s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.02s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.09s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.16s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.23s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.30s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.37s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.44s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.51s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.58s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.65s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.72s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.79s" x="70.6" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fin" style="animation-delay:1.86s" x="70.6" y="291.8" fill="#f2f1ec" font-size="16">:</text>
+<rect x="62.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="80.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:0.95s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.02s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.09s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">L</text>
+<text class="fr" style="animation-delay:1.16s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.23s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.30s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.37s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.44s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.51s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.58s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.65s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.72s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.79s" x="88.0" y="291.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fin" style="animation-delay:1.86s" x="88.0" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="80.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="97.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:0.95s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.02s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.09s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fr" style="animation-delay:1.16s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.23s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.30s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.37s" x="105.4" y="291.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.44s" x="105.4" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="97.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="127.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="134.8" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:0.95s" x="134.8" y="291.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fr" style="animation-delay:1.02s" x="134.8" y="291.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.09s" x="134.8" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.16s" x="134.8" y="291.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fin" style="animation-delay:1.23s" x="134.8" y="291.8" fill="#f2f1ec" font-size="16">S</text>
+<rect x="127.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="144.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.95s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.02s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.09s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.16s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.23s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.30s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.37s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.44s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.51s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.58s" x="152.2" y="291.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fin" style="animation-delay:1.65s" x="152.2" y="291.8" fill="#f2f1ec" font-size="16">L</text>
+<rect x="144.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="161.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="169.6" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:0.95s" x="169.6" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.02s" x="169.6" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.09s" x="169.6" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.16s" x="169.6" y="291.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.23s" x="169.6" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fin" style="animation-delay:1.30s" x="169.6" y="291.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="161.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="179.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.95s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.02s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.09s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.16s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.23s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.30s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.37s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.44s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.51s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.58s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.65s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.72s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.79s" x="187.0" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fin" style="animation-delay:1.86s" x="187.0" y="291.8" fill="#f2f1ec" font-size="16">E</text>
+<rect x="179.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="196.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.95s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.02s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.09s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.16s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.23s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.30s" x="204.4" y="291.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fin" style="animation-delay:1.37s" x="204.4" y="291.8" fill="#f2f1ec" font-size="16">P</text>
+<rect x="196.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="214.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="214.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="231.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="231.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="248.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="248.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="266.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="266.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="283.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="283.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="301.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="301.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="318.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="318.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="335.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="335.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="353.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="353.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="370.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="370.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="388.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="388.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="417.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.95s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.02s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.09s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.16s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.23s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.30s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.37s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.44s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.51s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.58s" x="425.2" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fin" style="animation-delay:1.65s" x="425.2" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="417.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="434.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:0.95s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.02s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.09s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.16s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.23s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.30s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.37s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:1.44s" x="442.6" y="291.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fin" style="animation-delay:1.51s" x="442.6" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="434.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="452.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:0.95s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.02s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fr" style="animation-delay:1.09s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.16s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.23s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.30s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.37s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.44s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">F</text>
+<text class="fr" style="animation-delay:1.51s" x="460.0" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fin" style="animation-delay:1.58s" x="460.0" y="291.8" fill="#f2f1ec" font-size="16">-</text>
+<rect x="452.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="469.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="469.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="487.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="487.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="504.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="504.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="521.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="521.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="539.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="539.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="556.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="556.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="574.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="574.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="591.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="591.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="620.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="628.6" y="291.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:0.95s" x="628.6" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.02s" x="628.6" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.09s" x="628.6" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.16s" x="628.6" y="291.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.23s" x="628.6" y="291.8" fill="#8d8f94" font-size="16">Y</text>
+<text class="fin" style="animation-delay:1.30s" x="628.6" y="291.8" fill="#ff5a4f" font-size="16">C</text>
+<rect x="620.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="638.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:0.95s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.02s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">Z</text>
+<text class="fr" style="animation-delay:1.09s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.16s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.23s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.30s" x="646.0" y="291.8" fill="#8d8f94" font-size="16">O</text>
+<text class="fin" style="animation-delay:1.37s" x="646.0" y="291.8" fill="#ff5a4f" font-size="16">A</text>
+<rect x="638.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="655.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:0.95s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">A</text>
+<text class="fr" style="animation-delay:1.02s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">X</text>
+<text class="fr" style="animation-delay:1.09s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.16s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.23s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.30s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fr" style="animation-delay:1.37s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.44s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:1.51s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">9</text>
+<text class="fr" style="animation-delay:1.58s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:1.65s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.72s" x="663.4" y="291.8" fill="#8d8f94" font-size="16">H</text>
+<text class="fin" style="animation-delay:1.79s" x="663.4" y="291.8" fill="#ff5a4f" font-size="16">N</text>
+<rect x="655.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="673.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">U</text>
+<text class="fr" style="animation-delay:0.95s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fr" style="animation-delay:1.02s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">Q</text>
+<text class="fr" style="animation-delay:1.09s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.16s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">7</text>
+<text class="fr" style="animation-delay:1.23s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.30s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.37s" x="680.8" y="291.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fin" style="animation-delay:1.44s" x="680.8" y="291.8" fill="#ff5a4f" font-size="16">C</text>
+<rect x="673.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="690.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="698.2" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:0.95s" x="698.2" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.02s" x="698.2" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.09s" x="698.2" y="291.8" fill="#8d8f94" font-size="16">R</text>
+<text class="fin" style="animation-delay:1.16s" x="698.2" y="291.8" fill="#ff5a4f" font-size="16">E</text>
+<rect x="690.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="707.8" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="715.6" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:0.95s" x="715.6" y="291.8" fill="#8d8f94" font-size="16">2</text>
+<text class="fr" style="animation-delay:1.02s" x="715.6" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.09s" x="715.6" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:1.16s" x="715.6" y="291.8" fill="#8d8f94" font-size="16">5</text>
+<text class="fr" style="animation-delay:1.23s" x="715.6" y="291.8" fill="#8d8f94" font-size="16">N</text>
+<text class="fin" style="animation-delay:1.30s" x="715.6" y="291.8" fill="#ff5a4f" font-size="16">L</text>
+<rect x="707.8" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="725.2" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">B</text>
+<text class="fr" style="animation-delay:0.95s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.02s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.09s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">K</text>
+<text class="fr" style="animation-delay:1.16s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.23s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">3</text>
+<text class="fr" style="animation-delay:1.30s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">E</text>
+<text class="fr" style="animation-delay:1.37s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.44s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.51s" x="733.0" y="291.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fin" style="animation-delay:1.58s" x="733.0" y="291.8" fill="#ff5a4f" font-size="16">L</text>
+<rect x="725.2" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="742.6" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">I</text>
+<text class="fr" style="animation-delay:0.95s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">6</text>
+<text class="fr" style="animation-delay:1.02s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">4</text>
+<text class="fr" style="animation-delay:1.09s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.16s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.23s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.30s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">S</text>
+<text class="fr" style="animation-delay:1.37s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fr" style="animation-delay:1.44s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.51s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">C</text>
+<text class="fr" style="animation-delay:1.58s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">W</text>
+<text class="fr" style="animation-delay:1.65s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">G</text>
+<text class="fr" style="animation-delay:1.72s" x="750.4" y="291.8" fill="#8d8f94" font-size="16">8</text>
+<text class="fin" style="animation-delay:1.79s" x="750.4" y="291.8" fill="#ff5a4f" font-size="16">E</text>
+<rect x="742.6" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="760.0" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<text class="fr" style="animation-delay:0.88s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">T</text>
+<text class="fr" style="animation-delay:0.95s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">V</text>
+<text class="fr" style="animation-delay:1.02s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">0</text>
+<text class="fr" style="animation-delay:1.09s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">D</text>
+<text class="fr" style="animation-delay:1.16s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">P</text>
+<text class="fr" style="animation-delay:1.23s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">J</text>
+<text class="fr" style="animation-delay:1.30s" x="767.8" y="291.8" fill="#8d8f94" font-size="16">1</text>
+<text class="fin" style="animation-delay:1.37s" x="767.8" y="291.8" fill="#ff5a4f" font-size="16">D</text>
+<rect x="760.0" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<rect x="777.4" y="274" width="15.6" height="24" rx="2" fill="#1b1c1f"/>
+<rect x="777.4" y="285.5" width="15.6" height="1" fill="#0a0a0b"/>
+<clipPath id="strip"><rect x="28" y="322" width="784" height="34" rx="3"/></clipPath>
+<rect x="28" y="322" width="784" height="34" rx="3" fill="#120d02"/>
+<g clip-path="url(#strip)"><g class="tick">
+<text x="44" y="344" textLength="1600" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   </text>
+<text x="1644" y="344" textLength="1600" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   </text>
+<text x="3244" y="344" textLength="1600" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   </text>
+</g></g>
+<linearGradient id="fl"><stop offset="0" stop-color="#120d02"/><stop offset="1" stop-color="#120d02" stop-opacity="0"/></linearGradient>
+<linearGradient id="fr" x1="1" x2="0"><stop offset="0" stop-color="#120d02"/><stop offset="1" stop-color="#120d02" stop-opacity="0"/></linearGradient>
+<rect x="28" y="322" width="40" height="34" fill="url(#fl)"/><rect x="772" y="322" width="40" height="34" fill="url(#fr)"/>
+</svg>
