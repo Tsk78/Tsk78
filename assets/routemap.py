@@ -16,7 +16,7 @@ W, H, Y = 840, 206, 128
 
 def build():
     o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img"
- aria-label="Route map. 2023 to 2024: website, AWS project, TJC WayFinder, UniBridge. Express section with no stops. 2026: WildDex, ML notebooks, fall detection, Keyglance, TELEBOT, MyLifeOS, Lyt. You are here.">
+ aria-label="Route map. 2023 to 2024: website, AWS project, TJC WayFinder, UniBridge. National service. 2026: WildDex, ML notebooks, fall detection, Keyglance, TELEBOT, MyLifeOS, Lyt. You are here.">
 <style>
   .pulse {{ transform-origin: var(--o); animation: pulse 2s ease-out infinite; }}
   @keyframes pulse {{ 0% {{ transform: scale(1); opacity: .7; }} 100% {{ transform: scale(3.2); opacity: 0; }} }}
@@ -33,8 +33,7 @@ def build():
     o.append(f'<line x1="{gap_start}" y1="{Y}" x2="{gap_end}" y2="{Y}" stroke="{MUTED}" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>')
     o.append(f'<line x1="{xb[0]}" y1="{Y}" x2="{xb[-1]}" y2="{Y}" stroke="{YELLOW}" stroke-width="5" stroke-linecap="round"/>')
     mid = (gap_start + gap_end) / 2
-    o.append(f'<text x="{mid}" y="{Y-14}" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="9.5" letter-spacing="1.3" fill="{MUTED}">EXPRESS</text>')
-    o.append(f'<text x="{mid}" y="{Y+26}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{MUTED}">NO STOPS</text>')
+    o.append(f'<text x="{mid}" y="{Y-14}" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="9.5" letter-spacing="1.3" fill="{MUTED}">NATIONAL SERVICE</text>')
     # line names
     o.append(f'<text x="{xa[0]-8}" y="{Y+52}" font-family="{SANS}" font-weight="700" font-size="9.5" letter-spacing="1.3" fill="{BLUE}">WEB LINE · 2023–24</text>')
     o.append(f'<text x="{xb[0]-8}" y="{Y+52}" font-family="{SANS}" font-weight="700" font-size="9.5" letter-spacing="1.3" fill="{YELLOW}">BUILD LINE · 2026</text>')
