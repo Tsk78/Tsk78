@@ -6,4 +6,27 @@
   <a href="https://github.com/Tsk78?tab=repositories"><b>Repos</b></a>
 </p>
 
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/platforms-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/platforms-header-light.svg" />
+  <img src="assets/platforms-header-dark.svg" width="100%" alt="Platforms" />
+</picture>
+
+<p>
+  <a href="https://github.com/Tsk78/lyt"><img src="assets/platform-lyt.svg" width="49.5%" alt="Platform 1: Lyt. Screen edges glow in the album's colours. Lyrics play along, word by word. Swift, macOS." /></a>
+  <a href="https://github.com/Tsk78/keyglance"><img src="assets/platform-keyglance.svg" width="49.5%" alt="Platform 2: Keyglance. A floating cheat sheet of your keyboard layout, for learning Colemak, Dvorak and co. Swift, Raycast." /></a>
+</p>
+<p>
+  <a href="https://github.com/Tsk78/MyLifeOS-releases"><img src="assets/platform-mylifeos.svg" width="49.5%" alt="Platform 3: MyLifeOS. Check-ins, habits, tasks, goals and a journal. Everything stays on your Mac." /></a>
+  <a href="https://github.com/Tsk78/TELEBOT"><img src="assets/platform-telebot.svg" width="49.5%" alt="Platform 4: TELEBOT. Reads Telegram group chats for events, then sends you the deadlines and reminders. Python, Claude API." /></a>
+</p>
+<p>
+  <a href="https://github.com/Tsk78/MVP"><img src="assets/platform-fallsense.svg" width="49.5%" alt="Platform 5: Wi-Fi Fall Detection. Senses falls from Wi-Fi signals between an ESP32 and a grid of phones. Hackathon." /></a>
+  <a href="https://github.com/Tsk78/4Fingers"><img src="assets/platform-wilddex.svg" width="49.5%" alt="Platform 6: Mandai WildDex. Offline wildlife-spotting app: map, camera, quests and a journal. Hackathon, AWS x Kiro." /></a>
+</p>
+
+<br />
+
 <sub>This README was written by a human. Allegedly.</sub>
