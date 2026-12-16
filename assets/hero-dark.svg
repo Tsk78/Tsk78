@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-label="Suraj Kumar. Senior prompt engineer. Junior everything else.">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  .msg { opacity: 0; animation: in .45s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .caret { opacity: 0; animation: in .01s linear forwards, blink 1.05s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .msg, .caret { animation: none; opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="839" height="469" rx="14" fill="#11161d" stroke="#232a33"/>
+<text x="40" y="44" class="mono" font-size="12" fill="#7d8590" letter-spacing=".04em">suraj-1.0-preview</text>
+<text x="800" y="44" text-anchor="end" class="mono" font-size="12" fill="#7d8590" letter-spacing=".04em">SUTD · COMPUTER SCIENCE AND DESIGN</text>
+<text x="38" y="108" class="sans" font-size="46" font-weight="700" fill="#e6edf3" letter-spacing="-.02em">Suraj Kumar</text>
+<text x="40" y="142" class="sans" font-size="19" fill="#7d8590">Senior prompt engineer. <tspan fill="#e6edf3">Junior everything else.</tspan></text>
+<line x1="40" y1="174" x2="800" y2="174" stroke="#232a33"/>
+<g class="msg" style="animation-delay:0.50s"><text x="40" y="212" class="mono" font-size="14" fill="#4b535d">user</text><text x="104" y="212" class="mono" font-size="14" fill="#7d8590">what do you do?</text></g>
+<g class="msg" style="animation-delay:1.10s"><text x="40" y="236" class="mono" font-size="14" fill="#ff7a59">suraj</text><text x="104" y="236" class="mono" font-size="14" fill="#e6edf3">Build for the web. Break it. Rebuild it slightly less broken.</text></g>
+<g class="msg" style="animation-delay:2.20s"><text x="40" y="274" class="mono" font-size="14" fill="#4b535d">user</text><text x="104" y="274" class="mono" font-size="14" fill="#7d8590">and the AI?</text></g>
+<g class="msg" style="animation-delay:2.80s"><text x="40" y="298" class="mono" font-size="14" fill="#ff7a59">suraj</text><text x="104" y="298" class="mono" font-size="14" fill="#e6edf3">It writes the first draft. I write the next four.</text></g>
+<g class="msg" style="animation-delay:3.90s"><text x="40" y="336" class="mono" font-size="14" fill="#4b535d">user</text><text x="104" y="336" class="mono" font-size="14" fill="#7d8590">how do I reach you?</text></g>
+<g class="msg" style="animation-delay:4.50s"><text x="40" y="360" class="mono" font-size="14" fill="#ff7a59">suraj</text><text x="104" y="360" class="mono" font-size="14" fill="#e6edf3">LinkedIn. Or open an issue. I reply when the model&#x27;s down.</text></g>
+<rect class="caret" style="animation-delay:4.80s, 5.10s" x="597" y="348" width="8" height="15" fill="#ff7a59"/>
+<line x1="40" y1="400" x2="800" y2="400" stroke="#232a33"/>
+<text x="40" y="430" class="mono" font-size="12"><tspan fill="#4b535d">context window</tspan><tspan fill="#7d8590" dx="8">3 tabs</tspan></text>
+<text x="224.25" y="430" class="mono" font-size="12"><tspan fill="#4b535d">temperature</tspan><tspan fill="#7d8590" dx="8">0.9</tspan></text>
+<text x="365.0" y="430" class="mono" font-size="12"><tspan fill="#4b535d">trained on</tspan><tspan fill="#7d8590" dx="8">TypeScript · React · Node · Python · Java · C++</tspan></text>
+</svg>
