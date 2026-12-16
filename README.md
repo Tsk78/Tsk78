@@ -1,4 +1,4 @@
-<img src="assets/board.svg" width="100%" alt="Departure board for Suraj Kumar, SUTD terminal. 03:00 Production via vibes: delayed. 08:30 SUTD CS+Design via lecture: boarding. 11:00 React via TypeScript: on time. 23:59 Deadline via panic: final call. Sleep: cancelled. Ticker: Senior prompt engineer. Junior everything else." />
+<img src="assets/board.svg" width="100%" alt="Departure board for Suraj Kumar, SUTD terminal. 03:00 Production via vibes: delayed. 08:30 SUTD CS+Design via lecture: boarding. 11:00 Life via trial and error: on time. 23:59 Deadline via panic: final call. Sleep: cancelled. Ticker: Senior prompt engineer. Junior everything else." />
 
 <p>
   <a href="https://www.linkedin.com/in/surajthesun"><b>LinkedIn</b></a> &nbsp;·&nbsp;

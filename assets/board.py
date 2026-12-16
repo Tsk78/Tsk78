@@ -10,11 +10,11 @@ INK, TILE, SEAM, HOUSING, MUTED = "#f2f1ec", "#1b1c1f", "#0a0a0b", "#0e0e10", "#
 YELLOW, GREEN, RED = "#ffc21a", "#3ddc84", "#ff5a4f"
 GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
 
-COLS = [("TIME", 5), ("DESTINATION", 16), ("VIA", 11), ("STATUS", 10)]
+COLS = [("TIME", 5), ("DESTINATION", 14), ("VIA", 13), ("STATUS", 10)]
 ROWS = [
     ("03:00", "PRODUCTION",     "VIBES",      "DELAYED",    YELLOW, False),
     ("08:30", "SUTD CS+DESIGN", "LECTURE",    "BOARDING",   GREEN,  False),
-    ("11:00", "REACT",          "TYPESCRIPT", "ON TIME",    INK,    False),
+    ("11:00", "LIFE",           "TRIAL & ERROR", "ON TIME", INK,    False),
     ("23:59", "DEADLINE",       "PANIC",      "FINAL CALL", YELLOW, True),
     ("--:--", "SLEEP",          "---",        "CANCELLED",  RED,    False),
 ]
@@ -46,7 +46,7 @@ def cell(x, y, ch, colour, start, blink=False, size=16):
 def build():
     H = 384
     out.append(f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img"
- aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 React via TypeScript, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Senior prompt engineer. Junior everything else.">
+ aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 Life via trial and error, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Senior prompt engineer. Junior everything else.">
 <style>
   text {{ font-family: {SANS}; font-weight: 700; text-anchor: middle; }}
   .fr {{ opacity: 0; animation: blip {FRAME}s steps(1); }}
