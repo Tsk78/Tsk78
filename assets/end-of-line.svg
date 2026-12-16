@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" role="img" aria-label="End of line. This README was written by a human. Allegedly.">
+<rect x=".5" y=".5" width="839" height="51" rx="8" fill="#0e0e10" stroke="#26272b"/>
+<rect x="14" y="14" width="24" height="24" rx="3" fill="#ffc21a"/>
+<rect x="20" y="24.5" width="12" height="3" fill="#0e0e10"/>
+<text x="52" y="31" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="11" letter-spacing="1.8" fill="#ffc21a">END OF LINE</text>
+<text x="822" y="31" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="1.3" fill="#6b6e75">THIS README WAS WRITTEN BY A HUMAN. ALLEGEDLY.</text>
+</svg>

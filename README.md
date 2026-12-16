@@ -1,9 +1,9 @@
 <img src="assets/board.svg" width="100%" alt="Departure board for Suraj Kumar, SUTD terminal. 03:00 Production via vibes: delayed. 08:30 SUTD CS+Design via lecture: boarding. 11:00 Life via trial and error: on time. 23:59 Deadline via panic: final call. Sleep: cancelled. Ticker: Please stand clear of the closing pull request. SUTD Computer Science and Design. Connections at linkedin.com/in/surajthesun." />
 
 <p>
-  <a href="https://www.linkedin.com/in/surajthesun"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://tsk78.github.io"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Tsk78?tab=repositories"><b>Repos</b></a>
+  <a href="https://www.linkedin.com/in/surajthesun"><img src="assets/sign-linkedin.svg" width="32.8%" alt="LinkedIn" /></a>
+  <a href="https://tsk78.github.io"><img src="assets/sign-website.svg" width="32.8%" alt="Website" /></a>
+  <a href="https://github.com/Tsk78?tab=repositories"><img src="assets/sign-repos.svg" width="32.8%" alt="All repos" /></a>
 </p>
 
 <br />
@@ -39,4 +39,4 @@
 
 <br />
 
-<sub>This README was written by a human. Allegedly.</sub>
+<img src="assets/end-of-line.svg" width="100%" alt="End of line. This README was written by a human. Allegedly." />
