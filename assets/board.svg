@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="384" viewBox="0 0 840 384" role="img"
- aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 Life via trial and error, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Senior prompt engineer. Junior everything else.">
+ aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 Life via trial and error, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Please stand clear of the closing pull request. SUTD Computer Science and Design. Connections at linkedin.com/in/surajthesun.">
 <style>
   text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; text-anchor: middle; }
   .fr { opacity: 0; animation: blip 0.07s steps(1); }
   .fin { opacity: 0; animation: land .01s linear forwards; }
   .blink { animation: land .01s linear forwards, blink 1.2s steps(1) infinite; }
   .label { font-size: 10px; letter-spacing: .14em; fill: #6b6e75; text-anchor: start; font-weight: 600; }
-  .tick { animation: tick 38s linear infinite; }
+  .tick { animation: tick 18.1s linear infinite; }
   @keyframes blip { 0%, 100% { opacity: 1; } }
   @keyframes land { to { opacity: 1; } }
   @keyframes blink { 0% { opacity: 1; } 50% { opacity: .15; } }
-  @keyframes tick { to { transform: translateX(-1600px); } }
+  @keyframes tick { to { transform: translateX(-1264px); } }
   @media (prefers-reduced-motion: reduce) {
     .fr { display: none; } .fin, .blink { animation: none; opacity: 1; } .tick { animation: none; }
   }
@@ -1888,9 +1888,9 @@
 <clipPath id="strip"><rect x="28" y="322" width="784" height="34" rx="3"/></clipPath>
 <rect x="28" y="322" width="784" height="34" rx="3" fill="#120d02"/>
 <g clip-path="url(#strip)"><g class="tick">
-<text x="44" y="344" textLength="1600" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   </text>
-<text x="1644" y="344" textLength="1600" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   </text>
-<text x="3244" y="344" textLength="1600" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   </text>
+<text x="44" y="344" textLength="1264" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">PLEASE STAND CLEAR OF THE CLOSING PULL REQUEST   ···   SUTD COMPUTER SCIENCE AND DESIGN   ···   CONNECTIONS AT LINKEDIN.COM/IN/SURAJTHESUN   ···   </text>
+<text x="1308" y="344" textLength="1264" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">PLEASE STAND CLEAR OF THE CLOSING PULL REQUEST   ···   SUTD COMPUTER SCIENCE AND DESIGN   ···   CONNECTIONS AT LINKEDIN.COM/IN/SURAJTHESUN   ···   </text>
+<text x="2572" y="344" textLength="1264" lengthAdjust="spacing" style="text-anchor:start;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:14px;font-weight:600" fill="#ffc21a">PLEASE STAND CLEAR OF THE CLOSING PULL REQUEST   ···   SUTD COMPUTER SCIENCE AND DESIGN   ···   CONNECTIONS AT LINKEDIN.COM/IN/SURAJTHESUN   ···   </text>
 </g></g>
 <linearGradient id="fl"><stop offset="0" stop-color="#120d02"/><stop offset="1" stop-color="#120d02" stop-opacity="0"/></linearGradient>
 <linearGradient id="fr" x1="1" x2="0"><stop offset="0" stop-color="#120d02"/><stop offset="1" stop-color="#120d02" stop-opacity="0"/></linearGradient>

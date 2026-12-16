@@ -18,9 +18,9 @@ ROWS = [
     ("23:59", "DEADLINE",       "PANIC",      "FINAL CALL", YELLOW, True),
     ("--:--", "SLEEP",          "---",        "CANCELLED",  RED,    False),
 ]
-TICKER = ("SENIOR PROMPT ENGINEER. JUNIOR EVERYTHING ELSE.   ···   "
-          "ALL SERVICES TO PRODUCTION ARE SUBJECT TO HALLUCINATION   ···   "
-          "PASSENGERS ARE REMINDED THAT THE AI WROTE THE FIRST DRAFT   ···   ")
+TICKER = ("PLEASE STAND CLEAR OF THE CLOSING PULL REQUEST   ···   "
+          "SUTD COMPUTER SCIENCE AND DESIGN   ···   "
+          "CONNECTIONS AT LINKEDIN.COM/IN/SURAJTHESUN   ···   ")
 
 PITCH, TW, TH, GAP = 17.4, 15.6, 24, 12
 X0, FRAME = 28, 0.07
@@ -46,14 +46,14 @@ def cell(x, y, ch, colour, start, blink=False, size=16):
 def build():
     H = 384
     out.append(f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img"
- aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 Life via trial and error, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Senior prompt engineer. Junior everything else.">
+ aria-label="Departure board. Suraj Kumar, SUTD. 03:00 Production via vibes, delayed. 08:30 SUTD CS plus Design via lecture, boarding. 11:00 Life via trial and error, on time. 23:59 Deadline via panic, final call. Sleep, cancelled. Please stand clear of the closing pull request. SUTD Computer Science and Design. Connections at linkedin.com/in/surajthesun.">
 <style>
   text {{ font-family: {SANS}; font-weight: 700; text-anchor: middle; }}
   .fr {{ opacity: 0; animation: blip {FRAME}s steps(1); }}
   .fin {{ opacity: 0; animation: land .01s linear forwards; }}
   .blink {{ animation: land .01s linear forwards, blink 1.2s steps(1) infinite; }}
   .label {{ font-size: 10px; letter-spacing: .14em; fill: {MUTED}; text-anchor: start; font-weight: 600; }}
-  .tick {{ animation: tick 38s linear infinite; }}
+  .tick {{ animation: tick {{D}}s linear infinite; }}
   @keyframes blip {{ 0%, 100% {{ opacity: 1; }} }}
   @keyframes land {{ to {{ opacity: 1; }} }}
   @keyframes blink {{ 0% {{ opacity: 1; }} 50% {{ opacity: .15; }} }}
@@ -102,6 +102,6 @@ def build():
     out.append('<linearGradient id="fr" x1="1" x2="0"><stop offset="0" stop-color="#120d02"/><stop offset="1" stop-color="#120d02" stop-opacity="0"/></linearGradient>')
     out.append(f'<rect x="{X0}" y="{ty}" width="40" height="34" fill="url(#fl)"/><rect x="{W-X0-40}" y="{ty}" width="40" height="34" fill="url(#fr)"/>')
     out.append('</svg>\n')
-    return "\n".join(out).replace("{L}", str(L))
+    return "\n".join(out).replace("{L}", str(L)).replace("{D}", f"{L / 70:.1f}")
 
 open(f"{sys.argv[1]}/board.svg", "w").write(build())
